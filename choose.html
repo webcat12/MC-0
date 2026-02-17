@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>选择登录</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:system-ui}
+  body{width:100vw;height:100vh;display:flex;background:url('background.jpg') center/cover}
+  .left,.right{flex:1;display:grid;place-items:center;color:#fff;font-size:24px;cursor:pointer}
+  .left{background:rgba(44, 111, 236, 0.8)}
+  .right{background:rgba(124, 58, 237, 0.8)}
+  .box{text-align:center}
+</style>
+</head>
+<body>
+<div class="left" onclick="location.href='visitor.html'">
+  <div class="box">
+    <h2>游客登录</h2>
+    <p>昵称+密码+自定义头像</p>
+  </div>
+</div>
+<div class="right" onclick="location.href='dev.html'">
+  <div class="box">
+    <h2>开发者登录</h2>
+    <p>邮箱验证+发布资源</p>
+  </div>
+</div>
+</body>
+</html>

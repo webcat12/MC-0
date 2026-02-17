@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>欢迎</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:system-ui}
+  body{width:100vw;height:100vh;background:url('background.jpg') center/cover;position:relative}
+  .overlay{position:absolute;inset:0;background:rgba(0,0,0,.5)}
+  .welcome{position:absolute;top:35%;left:50%;transform:translate(-50%,-50%);font-size:100px;color:#ff4757;text-shadow:0 0 20px #ff4757}
+  .enter{position:absolute;bottom:80px;right:80px;font-size:50px;color:#ff4757;background:rgba(255,71,87,.2);border:3px solid #ff4757;border-radius:12px;padding:12px 30px;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="overlay"></div>
+<div class="welcome">欢迎！</div>
+<button class="enter" onclick="location.href='choose.html'">进入</button>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>游客登录</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="sci-bg">
+  <div class="login-card">
+    <h2>游客登录</h2>
+    <div class="avatar-section">
+      <img id="preview" class="circle-avatar" src="https://picsum.photos/id/64/100/100">
+      <label for="avatar" class="avatar-label">选择头像</label>
+      <input type="file" id="avatar" accept="image/*" onchange="previewAvatar()">
+    </div>
+    <input type="text" id="name" placeholder="输入昵称">
+    <input type="password" id="pwd" placeholder="设置密码">
+    <button class="btn-primary" onclick="loginVisitor()">登录进入</button>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>

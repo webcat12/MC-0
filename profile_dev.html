@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>个人中心</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="sci-bg">
+  <div class="profile-card">
+    <h2>个人中心</h2>
+    <img id="myAvatar" class="circle-avatar big" src="https://picsum.photos/id/64/100/100">
+    <label for="changeAvatar" class="avatar-label">更换头像</label>
+    <input type="file" id="changeAvatar" accept="image/*" onchange="updateAvatar()">
+    <div id="myName" class="profile-name"></div>
+    <textarea id="intro" placeholder="编辑个人简介"></textarea>
+    <button class="btn-secondary" onclick="saveIntro()">保存简介</button>
+    <button class="btn-primary" onclick="location.href='publish.html'">上传资源</button>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>

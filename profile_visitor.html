@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>个人中心</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="sci-bg">
+  <div class="profile-card">
+    <h2>个人中心</h2>
+    <img id="myAvatar" class="circle-avatar big" src="https://picsum.photos/id/64/100/100">
+    <label for="changeAvatar" class="avatar-label">更换头像</label>
+    <input type="file" id="changeAvatar" accept="image/*" onchange="updateAvatar()">
+    <div id="myName" class="profile-name"></div>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>

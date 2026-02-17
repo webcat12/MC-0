@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>MC资源库</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="sci-bg">
+  <header class="header">
+    <div class="logo">MC资源库</div>
+    <div class="user-bar">
+      <img id="avatar" class="circle-avatar" onclick="goProfile()">
+      <span id="username"></span>
+      <button class="btn-logout" onclick="logout()">退出</button>
+    </div>
+  </header>
+  <div class="search-box">
+    <input id="search" placeholder="搜索资源..." oninput="search()">
+  </div>
+  <div class="cat-tabs">
+    <button onclick="cat('mod')">MOD</button>
+    <button onclick="cat('texture')">资源包</button>
+    <button onclick="cat('shader')">光影</button>
+    <button onclick="cat('modpack')">整合包</button>
+  </div>
+  <div id="list" class="resource-list"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
